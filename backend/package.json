@@ -1,0 +1,35 @@
+{
+  "name": "moderation-dashboard-backend",
+  "version": "1.0.0",
+  "description": "Moderation dashboard API: create, view and moderate product reviews with automatic risk scoring",
+  "type": "module",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test src/services/riskScoringService.test.ts"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "dependencies": {
+    "cors": "2.8.6",
+    "dotenv": "17.4.2",
+    "express": "5.3.0",
+    "joi": "17.13.9",
+    "mongoose": "9.13.5",
+    "morgan": "1.12.1",
+    "swagger-ui-express": "5.0.1"
+  },
+  "devDependencies": {
+    "@types/cors": "2.8.19",
+    "@types/express": "5.0.6",
+    "@types/morgan": "1.9.10",
+    "@types/node": "22.20.8",
+    "@types/swagger-ui-express": "4.1.8",
+    "tsx": "4.23.16",
+    "typescript": "5.9.3"
+  }
+}
